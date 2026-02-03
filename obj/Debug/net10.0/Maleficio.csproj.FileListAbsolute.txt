@@ -1,0 +1,15 @@
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\bin\Debug\net10.0\Maleficio.exe
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\bin\Debug\net10.0\Maleficio.deps.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\bin\Debug\net10.0\Maleficio.runtimeconfig.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\bin\Debug\net10.0\Maleficio.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\bin\Debug\net10.0\Maleficio.pdb
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.AssemblyInfoInputs.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.AssemblyInfo.cs
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.csproj.CoreCompileInputs.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.sourcelink.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\refint\Maleficio.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.pdb
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\Maleficio.genruntimeconfig.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Maleficio\Maleficio\obj\Debug\net10.0\ref\Maleficio.dll

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Maleficio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6a08ad9d98516c3535010941f9ff9eea7b0a8d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36dd35ba469f9902311ffb1c622663a8613ffa37")]
 [assembly: System.Reflection.AssemblyProductAttribute("Maleficio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Maleficio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

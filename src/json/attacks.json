@@ -1,0 +1,103 @@
+{
+  "attacks": [
+    {
+      "id": 1,
+      "name": "Golpe Básico",
+      "description": "Un golpe simple con tu arma",
+      "baseDamage": 0,
+      "manaCost": 1,
+      "levelRequired": 1,
+      "type": "Físico",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    },
+    {
+      "id": 2,
+      "name": "Corte Rápido",
+      "description": "Un ataque rápido que hace daño adicional",
+      "baseDamage": 5,
+      "manaCost": 3,
+      "levelRequired": 2,
+      "type": "Físico",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    },
+    {
+      "id": 3,
+      "name": "Espada Ardiente",
+      "description": "Envuelve tu espada en llamas para hacer más daño",
+      "baseDamage": 8,
+      "manaCost": 5,
+      "levelRequired": 3,
+      "type": "Mágico",
+      "enemyTypeBonus": "No-Muerto",
+      "enemyTypeBonusDamage": 5
+    },
+    {
+      "id": 4,
+      "name": "Golpe Devastador",
+      "description": "Un golpe poderoso que causa gran daño",
+      "baseDamage": 12,
+      "manaCost": 8,
+      "levelRequired": 4,
+      "type": "Físico",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    },
+    {
+      "id": 5,
+      "name": "Rayo Sagrado",
+      "description": "Un rayo de luz que hace daño extra a no-muertos",
+      "baseDamage": 10,
+      "manaCost": 6,
+      "levelRequired": 5,
+      "type": "Mágico",
+      "enemyTypeBonus": "No-Muerto",
+      "enemyTypeBonusDamage": 8
+    },
+    {
+      "id": 6,
+      "name": "Mordisco Bestial",
+      "description": "Un ataque feroz especialmente efectivo contra bestias",
+      "baseDamage": 7,
+      "manaCost": 4,
+      "levelRequired": 3,
+      "type": "Físico",
+      "enemyTypeBonus": "Bestia",
+      "enemyTypeBonusDamage": 6
+    },
+    {
+      "id": 7,
+      "name": "Golpe de Trueno",
+      "description": "Un ataque eléctrico devastador",
+      "baseDamage": 15,
+      "manaCost": 10,
+      "levelRequired": 6,
+      "type": "Mágico",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    },
+    {
+      "id": 8,
+      "name": "Espada del Vacío",
+      "description": "Un ataque místico que absorbe la energía del enemigo",
+      "baseDamage": 18,
+      "manaCost": 12,
+      "levelRequired": 7,
+      "type": "Especial",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    },
+    {
+      "id": 9,
+      "name": "Ataque Final",
+      "description": "Tu técnica más poderosa, consume mucha mana",
+      "baseDamage": 25,
+      "manaCost": 20,
+      "levelRequired": 8,
+      "type": "Especial",
+      "enemyTypeBonus": null,
+      "enemyTypeBonusDamage": 0
+    }
+  ]
+}

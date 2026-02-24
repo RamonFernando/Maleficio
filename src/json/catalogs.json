@@ -1,0 +1,241 @@
+{
+  "enemies": [
+    {
+      "id": 1,
+      "name": "Orco",
+      "health": 30,
+      "maxHealth": 30,
+      "attack": 5,
+      "type": "Orco",
+      "isBoss": false,
+      "levelMin": 1
+    },
+    {
+      "id": 2,
+      "name": "Esqueleto",
+      "health": 20,
+      "maxHealth": 20,
+      "attack": 4,
+      "type": "No-Muerto",
+      "isBoss": false,
+      "levelMin": 1
+    },
+    {
+      "id": 3,
+      "name": "Lobo",
+      "health": 25,
+      "maxHealth": 25,
+      "attack": 6,
+      "type": "Bestia",
+      "isBoss": false,
+      "levelMin": 1
+    },
+    {
+      "id": 4,
+      "name": "Lobo Alfa",
+      "health": 35,
+      "maxHealth": 35,
+      "attack": 8,
+      "type": "Bestia",
+      "isBoss": false,
+      "levelMin": 4
+    },
+    {
+      "id": 5,
+      "name": "Guerrero Orco",
+      "health": 40,
+      "maxHealth": 40,
+      "attack": 9,
+      "type": "Orco",
+      "isBoss": false,
+      "levelMin": 5
+    },
+    {
+      "id": 6,
+      "name": "Nigromante",
+      "health": 35,
+      "maxHealth": 35,
+      "attack": 7,
+      "type": "No-Muerto",
+      "isBoss": false,
+      "levelMin": 4
+    },
+    {
+      "id": 7,
+      "name": "Trol",
+      "health": 50,
+      "maxHealth": 50,
+      "attack": 11,
+      "type": "Orco",
+      "isBoss": false,
+      "levelMin": 6
+    },
+    {
+      "id": 8,
+      "name": "Caballero Espectral",
+      "health": 45,
+      "maxHealth": 45,
+      "attack": 12,
+      "type": "No-Muerto",
+      "isBoss": false,
+      "levelMin": 7
+    },
+    {
+      "id": 9,
+      "name": "Colmillo Oscuro",
+      "health": 55,
+      "maxHealth": 55,
+      "attack": 12,
+      "type": "Bestia",
+      "isBoss": false,
+      "levelMin": 7
+    },
+    {
+      "id": 10,
+      "name": "Señor del Maleficio",
+      "health": 100,
+      "maxHealth": 100,
+      "attack": 20,
+      "type": "Boss",
+      "isBoss": true,
+      "levelMin": 4
+    },
+    {
+      "id": 11,
+      "name": "Señor Supremo del Maleficio",
+      "health": 200,
+      "maxHealth": 200,
+      "attack": 25,
+      "type": "Boss",
+      "isBoss": true,
+      "levelMin": 8
+    },
+    {
+      "id": 12,
+      "name": "Señor Ancestral del Maleficio",
+      "health": 150,
+      "maxHealth": 150,
+      "attack": 30,
+      "type": "Boss",
+      "isBoss": true,
+      "levelMin": 1
+    },
+    {
+      "id": 13,
+      "name": "Archi-Enemigo Ancestral",
+      "health": 50,
+      "maxHealth": 50,
+      "attack": 5,
+      "type": "No-Muerto",
+      "isBoss": false,
+      "levelMin": 1
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Espada Oxidada",
+      "type": "Arma",
+      "value": 5,
+      "rarity": "Comun"
+    },
+    {
+      "id": 2,
+      "name": "Poción Menor",
+      "type": "Poción",
+      "value": 10,
+      "rarity": "Comun"
+    },
+    {
+      "id": 3,
+      "name": "Armadura de Cuero",
+      "type": "Armadura",
+      "value": 6,
+      "rarity": "Comun"
+    },
+    {
+      "id": 4,
+      "name": "Hacha de Guerra",
+      "type": "Arma",
+      "value": 9,
+      "rarity": "Raro"
+    },
+    {
+      "id": 5,
+      "name": "Poción Mediana",
+      "type": "Poción",
+      "value": 20,
+      "rarity": "Raro"
+    },
+    {
+      "id": 6,
+      "name": "Poción Mayor",
+      "type": "Poción",
+      "value": 30,
+      "rarity": "Raro"
+    },
+    {
+      "id": 7,
+      "name": "Espada Rúnica",
+      "type": "Arma",
+      "value": 12,
+      "rarity": "Epico"
+    },
+    {
+      "id": 8,
+      "name": "Armadura del Vacío",
+      "type": "Armadura",
+      "value": 14,
+      "rarity": "Epico"
+    },
+    {
+      "id": 9,
+      "name": "Colmillo del Lobo Primigenio",
+      "type": "Arma",
+      "value": 20,
+      "rarity": "Mitico"
+    },
+    {
+      "id": 10,
+      "name": "Corazón del Maleficio",
+      "type": "Armadura",
+      "value": 25,
+      "rarity": "Mitico"
+    },
+    {
+      "id": 11,
+      "name": "Capa de las Sombras Eternas",
+      "type": "Armadura",
+      "value": 22,
+      "rarity": "Mitico"
+    },
+    {
+      "id": 12,
+      "name": "Poción de Mana Menor",
+      "type": "Poción de Mana",
+      "value": 8,
+      "rarity": "Comun"
+    },
+    {
+      "id": 13,
+      "name": "Poción de Mana Mediana",
+      "type": "Poción de Mana",
+      "value": 15,
+      "rarity": "Raro"
+    },
+    {
+      "id": 14,
+      "name": "Poción de Mana Mayor",
+      "type": "Poción de Mana",
+      "value": 25,
+      "rarity": "Raro"
+    },
+    {
+      "id": 15,
+      "name": "Espada Legendaria",
+      "type": "Arma",
+      "value": 30,
+      "rarity": "Legendaria"
+    }
+  ]
+}

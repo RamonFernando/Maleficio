@@ -18,9 +18,12 @@ namespace Maleficio
                 {
                     Console.WriteLine($"Opción no válida, debes ingresar un número entre {min} y {max}");
                     PrintKeyPressToContinue();
+                    Console.Clear();
                     continue;
                 }
 
+                Console.Clear();
+                
                 switch (option)
                 {
                     case 1:
@@ -39,6 +42,7 @@ namespace Maleficio
                     default:
                         Console.WriteLine("Opción no válida. Inténtalo de nuevo.");
                         PrintKeyPressToContinue();
+                        Console.Clear();
                         break;
                 }
             }

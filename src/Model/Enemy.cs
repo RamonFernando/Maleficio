@@ -12,6 +12,21 @@ namespace Maleficio
 
         public bool IsBoss { get; set; } = false;
         public int LevelMin { get; set; } = 1;
-        // public int LevelMax { get; set; } = 10;
+
+        /// <summary>Devuelve una copia del enemigo con vida al máximo (para resetear sala).</summary>
+        public Enemy Clone()
+        {
+            return new Enemy
+            {
+                Id = Id,
+                Name = Name,
+                Health = MaxHealth,
+                MaxHealth = MaxHealth,
+                Attack = Attack,
+                Type = Type,
+                IsBoss = IsBoss,
+                LevelMin = LevelMin
+            };
+        }
     }
 }

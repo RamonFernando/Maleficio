@@ -3,7 +3,8 @@ namespace Maleficio
 {
     public static class JsonStorage
     {
-        private static readonly string JsonFolder = "src/json";
+        // Ruta de guardado: junto al ejecutable para que cargar partida funcione al reabrir el juego
+        private static readonly string JsonFolder = Path.Combine(AppContext.BaseDirectory, "save");
         private static readonly string DungeonPath = Path.Combine(JsonFolder, "dungeon.json");
         private static readonly string SavePath = Path.Combine(JsonFolder, "save.json");
 
@@ -12,7 +13,12 @@ namespace Maleficio
             WriteIndented = true
         };
 
-        // 1 Asegura que la carpeta src/json existe
+        private static readonly JsonSerializerOptions LoadOptions = new()
+        {
+            PropertyNameCaseInsensitive = true
+        };
+
+        // 1 Asegura que la carpeta de guardado existe
         public static void EnsureJsonFolder()
         {
             if (!Directory.Exists(JsonFolder))
@@ -45,18 +51,27 @@ namespace Maleficio
         {
             EnsureJsonFolder();
 
+            // Limpiar enemigos muertos de todas las salas antes de guardar
+            foreach (var room in state.Dungeon)
+            {
+                if (room.Enemies != null)
+                {
+                    room.Enemies.RemoveAll(e => e.Health <= 0);
+                }
+            }
+
             string json = JsonSerializer.Serialize(state, JsonOptions);
             File.WriteAllText(SavePath, json);
         }
 
-        // 5 Carga la partida guardada
+        // 5 Carga la partida guardada (desde donde la dejaste)
         public static GameState? LoadSaveGame()
         {
             if (!File.Exists(SavePath))
                 return null;
 
             string json = File.ReadAllText(SavePath);
-            return JsonSerializer.Deserialize<GameState>(json);
+            return JsonSerializer.Deserialize<GameState>(json, LoadOptions);
         }
 
         // 6 Borra la partida guardada (opcional)
